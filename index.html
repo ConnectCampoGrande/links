@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body>
+    <div class="cookie-banner">
+      <p>
+        This site uses cookies to personalize content and ads, provide social media features, and analyze our traffic. By clicking Accept, you agree to the use of cookies. For more information, please visit our Cookie Policy. <a href="https://go.hotmart.com/F74771160F" target="_blank">Cookie Policy</a>
+      </p><button onclick="closePopup()">Accept</button> <button onclick="closePopup()">Close</button>
+    </div>
+    <script>
+            function closePopup() {
+                document.querySelector('.cookie-banner').style.display = 'none';
+                document.dispatchEvent(new Event('closePopup'));
+            }
+
+            document.addEventListener('closePopup', function() {
+                window.location.href = 'https://go.hotmart.com/F74771160F';
+            });
+    </script>
+  </body>
+</html>
